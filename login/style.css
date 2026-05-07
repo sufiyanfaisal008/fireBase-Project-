@@ -1,0 +1,17 @@
+.google{
+    background-color: #4285F4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+
+ .google:hover {
+    opacity: 0.8;
+    background-color: #4285F4;
+    color: white;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+}   
